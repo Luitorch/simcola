@@ -1,0 +1,8 @@
+# binarios
+*.exe
+/simcola
+/dist/
+
+# editores
+.vscode/
+.idea/

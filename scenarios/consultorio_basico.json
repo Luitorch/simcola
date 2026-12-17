@@ -1,0 +1,9 @@
+{
+  "name": "Consultorio básico: atención sin cita",
+  "doctors": 3,
+  "arrivals_per_hour": 10,
+  "service": { "type": "lognormal", "mean": 15, "cv": 0.6 },
+  "open_hours": 8,
+  "warmup_hours": 0,
+  "target_wait_min": 20
+}

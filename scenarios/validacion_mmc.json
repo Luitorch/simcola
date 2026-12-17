@@ -1,0 +1,9 @@
+{
+  "name": "Validación M/M/c: llegadas Poisson, atención exponencial, estado estable",
+  "doctors": 3,
+  "arrivals_per_hour": 10,
+  "service": { "type": "exp", "mean": 15 },
+  "open_hours": 2000,
+  "warmup_hours": 50,
+  "target_wait_min": 20
+}
